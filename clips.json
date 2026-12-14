@@ -54793,6 +54793,324 @@
         },
         "embedding": null
       }
+    },
+    {
+      "movieId": 399,
+      "clips": [
+        {
+          "driveId": "10t_ajGEjMSXgp8UDmw6lkjmNJNuqVQXW"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:30:33.460589+00:00",
+        "tags": {
+          "moods": [
+            "inspiring",
+            "tense",
+            "epic"
+          ],
+          "complexity": "thought-provoking",
+          "watchWith": [
+            "alone"
+          ],
+          "pacing": "slow",
+          "hiddenVibes": [
+            "quiet emotional aftertaste"
+          ],
+          "themes": [
+            "true story",
+            "personal legacy",
+            "pursuit of a dream"
+          ],
+          "emotions": [
+            "hope",
+            "melancholy"
+          ],
+          "energy": "medium",
+          "ending": "unknown",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "вдохновляющее кино, чтобы зарядиться",
+            "напряженный фильм, который держит в тонусе",
+            "масштабное кино с большим размахом",
+            "фильм для спокойного просмотра одному",
+            "умный фильм, после которого хочется подумать",
+            "неспешное кино с настроением"
+          ],
+          "avoidPhrases": [
+            "если нужен расслабленный фон без тревоги",
+            "если не хочется думать и вникать",
+            "если нужен быстрый экшен без медленных сцен"
+          ],
+          "situations": [
+            "тихий вечер одному",
+            "поздний вечер, когда хочется погрузиться",
+            "когда хочется держаться в напряжении",
+            "когда нужна мотивация или подъем"
+          ],
+          "summary": "Вдохновляющее кино с идеями, которые остаются после просмотра; лучше всего сработает одному. Неспешный ритм помогает погрузиться в настроение. Вайб: quiet emotional aftertaste."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 75871,
+      "clips": [
+        {
+          "driveId": "1rR5IAxgu2j8WklzIfFn4qz1xWaLq0P95"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:30:59.952703+00:00",
+        "tags": {
+          "moods": [
+            "sad",
+            "tense",
+            "atmospheric"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "alone"
+          ],
+          "pacing": "balanced",
+          "hiddenVibes": [
+            "quiet emotional aftertaste",
+            "sense of wonder",
+            "mystery-night energy"
+          ],
+          "themes": [
+            "crime",
+            "search for truth",
+            "fear and uncertainty"
+          ],
+          "emotions": [
+            "melancholy",
+            "anxiety",
+            "joy"
+          ],
+          "energy": "medium",
+          "ending": "unexpected",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "эмоциональный фильм, который тронет",
+            "напряженный фильм, который держит в тонусе",
+            "атмосферный фильм, чтобы погрузиться",
+            "фильм для спокойного просмотра одному",
+            "фильм с чувством чуда и открытия",
+            "загадочный фильм для ночного просмотра",
+            "фильм с ровным темпом на вечер",
+            "криминальная история с характером"
+          ],
+          "avoidPhrases": [
+            "если хочется совсем легкое и веселое кино",
+            "если нужен расслабленный фон без тревоги"
+          ],
+          "situations": [
+            "тихий вечер одному",
+            "поздний вечер, когда хочется погрузиться",
+            "когда хочется держаться в напряжении"
+          ],
+          "summary": "Эмоционально тяжелое кино с понятным балансом эмоций и сюжета; лучше всего сработает одному. Ровный темп держит внимание без перегруза. Вайб: quiet emotional aftertaste."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 959606,
+      "clips": [
+        {
+          "driveId": "1u06_dorbAmECmRcEtBVNagbB1FwMR65F"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:31:42.015990+00:00",
+        "tags": {
+          "moods": [
+            "epic",
+            "inspiring",
+            "romantic"
+          ],
+          "complexity": "thought-provoking",
+          "watchWith": [
+            "couple"
+          ],
+          "pacing": "slow",
+          "hiddenVibes": [
+            "quiet emotional aftertaste"
+          ],
+          "themes": [
+            "true story",
+            "personal legacy",
+            "love and attachment"
+          ],
+          "emotions": [
+            "hope",
+            "melancholy",
+            "tenderness"
+          ],
+          "energy": "medium",
+          "ending": "unknown",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "масштабное кино с большим размахом",
+            "вдохновляющее кино, чтобы зарядиться",
+            "что посмотреть вдвоем с романтичным вайбом",
+            "что посмотреть вдвоем вечером",
+            "умный фильм, после которого хочется подумать",
+            "неспешное кино с настроением",
+            "трогательная история про чувства"
+          ],
+          "avoidPhrases": [
+            "если не хочется думать и вникать",
+            "если нужен быстрый экшен без медленных сцен"
+          ],
+          "situations": [
+            "вечер вдвоем",
+            "поздний вечер, когда хочется погрузиться",
+            "когда нужна мотивация или подъем"
+          ],
+          "summary": "Масштабное кино с идеями, которые остаются после просмотра; хорошо подойдет для просмотра вдвоем. Неспешный ритм помогает погрузиться в настроение. Вайб: quiet emotional aftertaste."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 354799,
+      "clips": [
+        {
+          "driveId": "1tTWdDP3Kc9dUYA0Il2dyH3rumMXkFHR_"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:33:53.144516+00:00",
+        "tags": {
+          "moods": [
+            "tense"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "alone"
+          ],
+          "pacing": "slow",
+          "hiddenVibes": [
+            "retro",
+            "mystery-night energy",
+            "street-level grit"
+          ],
+          "themes": [
+            "crime",
+            "search for truth",
+            "survival in conflict"
+          ],
+          "emotions": [
+            "curiosity"
+          ],
+          "energy": "low",
+          "ending": "unknown",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "напряженный фильм, который держит в тонусе",
+            "фильм для спокойного просмотра одному",
+            "загадочный фильм для ночного просмотра",
+            "жесткое приземленное криминальное кино",
+            "неспешное кино с настроением",
+            "напряженная история про выживание",
+            "криминальная история с характером"
+          ],
+          "avoidPhrases": [
+            "если нужен расслабленный фон без тревоги",
+            "если нужен быстрый экшен без медленных сцен"
+          ],
+          "situations": [
+            "тихий вечер одному",
+            "поздний вечер, когда хочется погрузиться",
+            "когда хочется держаться в напряжении"
+          ],
+          "summary": "Напряженное кино с понятным балансом эмоций и сюжета; лучше всего сработает одному. Неспешный ритм помогает погрузиться в настроение. Вайб: retro."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 453406,
+      "clips": [
+        {
+          "driveId": "1pHiNQywdePht_9DHJ1Z8wjk0vXSaqIyv"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:34:31.862965+00:00",
+        "tags": {
+          "moods": [
+            "epic",
+            "romantic",
+            "sad"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "group"
+          ],
+          "pacing": "dynamic",
+          "hiddenVibes": [
+            "sense of wonder",
+            "quiet emotional aftertaste"
+          ],
+          "themes": [
+            "love and attachment",
+            "survival",
+            "survival in conflict"
+          ],
+          "emotions": [
+            "adrenaline",
+            "melancholy",
+            "tenderness"
+          ],
+          "energy": "high",
+          "ending": "unknown",
+          "targetAudience": [
+            "worldbuilding lovers"
+          ],
+          "searchPhrases": [
+            "масштабное кино с большим размахом",
+            "что посмотреть вдвоем с романтичным вайбом",
+            "эмоциональный фильм, который тронет",
+            "фильм под компанию без провисаний",
+            "фильм с чувством чуда и открытия",
+            "динамичный фильм без скучных пауз",
+            "трогательная история про чувства",
+            "напряженная история про выживание"
+          ],
+          "avoidPhrases": [
+            "если хочется совсем легкое и веселое кино",
+            "если хочется тихое и созерцательное кино"
+          ],
+          "situations": [
+            "просмотр с друзьями",
+            "когда хочется держаться в напряжении",
+            "когда нужен эмоциональный заряд"
+          ],
+          "summary": "Масштабное кино с понятным балансом эмоций и сюжета; может зайти в компании. Быстрый темп не дает фильму просесть. Вайб: sense of wonder."
+        },
+        "embedding": null
+      }
     }
   ]
 }
