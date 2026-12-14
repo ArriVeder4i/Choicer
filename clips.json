@@ -55429,6 +55429,308 @@
         },
         "embedding": null
       }
+    },
+    {
+      "movieId": 40895,
+      "clips": [
+        {
+          "driveId": "1Pk9EaCgbe4hLIRrJN1wC-2KaC6DI5TG-"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:38:08.876420+00:00",
+        "tags": {
+          "moods": [
+            "inspiring",
+            "light"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "group"
+          ],
+          "pacing": "dynamic",
+          "hiddenVibes": [
+            "cinematic mood piece"
+          ],
+          "themes": [
+            "pursuit of a dream"
+          ],
+          "emotions": [
+            "hope",
+            "amusement",
+            "joy"
+          ],
+          "energy": "high",
+          "ending": "unknown",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "вдохновляющее кино, чтобы зарядиться",
+            "что-то легкое и приятное на вечер",
+            "фильм под компанию без провисаний",
+            "динамичный фильм без скучных пауз"
+          ],
+          "avoidPhrases": [
+            "если хочется тихое и созерцательное кино"
+          ],
+          "situations": [
+            "просмотр с друзьями",
+            "после тяжелого дня, чтобы разгрузиться",
+            "когда хочется держаться в напряжении",
+            "когда нужна мотивация или подъем",
+            "когда нужен эмоциональный заряд"
+          ],
+          "summary": "Вдохновляющее кино с понятным балансом эмоций и сюжета; может зайти в компании. Быстрый темп не дает фильму просесть. Вайб: cinematic mood piece."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 46089,
+      "clips": [
+        {
+          "driveId": "1AteQosh7b8zXJ430cwz22B7ndwGQDGLy"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:38:42.839333+00:00",
+        "tags": {
+          "moods": [
+            "romantic",
+            "light"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "couple",
+            "group"
+          ],
+          "pacing": "dynamic",
+          "hiddenVibes": [
+            "retro",
+            "street-level grit",
+            "nostalgic undertone"
+          ],
+          "themes": [
+            "love and attachment",
+            "true story",
+            "crime"
+          ],
+          "emotions": [
+            "tenderness",
+            "amusement",
+            "joy"
+          ],
+          "energy": "high",
+          "ending": "unknown",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "что посмотреть вдвоем с романтичным вайбом",
+            "что-то легкое и приятное на вечер",
+            "что посмотреть вдвоем вечером",
+            "фильм под компанию без провисаний",
+            "жесткое приземленное криминальное кино",
+            "динамичный фильм без скучных пауз",
+            "трогательная история про чувства",
+            "криминальная история с характером"
+          ],
+          "avoidPhrases": [
+            "если хочется тихое и созерцательное кино"
+          ],
+          "situations": [
+            "вечер вдвоем",
+            "просмотр с друзьями",
+            "после тяжелого дня, чтобы разгрузиться",
+            "когда хочется держаться в напряжении",
+            "когда нужен эмоциональный заряд"
+          ],
+          "summary": "Романтичное кино с понятным балансом эмоций и сюжета; хорошо подойдет для просмотра вдвоем. Быстрый темп не дает фильму просесть. Вайб: retro."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 44045,
+      "clips": [
+        {
+          "driveId": "1aKz9487ClKg9E72-yQtZ-Mp1LPW1aR0W"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:39:26.542282+00:00",
+        "tags": {
+          "moods": [
+            "light",
+            "romantic",
+            "epic"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "group"
+          ],
+          "pacing": "dynamic",
+          "hiddenVibes": [
+            "retro",
+            "nostalgic undertone"
+          ],
+          "themes": [
+            "true story",
+            "personal legacy",
+            "love and attachment"
+          ],
+          "emotions": [
+            "amusement",
+            "joy",
+            "tenderness"
+          ],
+          "energy": "high",
+          "ending": "happy",
+          "targetAudience": [
+            "broad movie audience"
+          ],
+          "searchPhrases": [
+            "что-то легкое и приятное на вечер",
+            "что посмотреть вдвоем с романтичным вайбом",
+            "масштабное кино с большим размахом",
+            "фильм под компанию без провисаний",
+            "динамичный фильм без скучных пауз",
+            "трогательная история про чувства"
+          ],
+          "avoidPhrases": [
+            "если хочется тихое и созерцательное кино"
+          ],
+          "situations": [
+            "просмотр с друзьями",
+            "после тяжелого дня, чтобы разгрузиться",
+            "когда хочется держаться в напряжении",
+            "когда нужен эмоциональный заряд"
+          ],
+          "summary": "Легкое кино с понятным балансом эмоций и сюжета; может зайти в компании. Быстрый темп не дает фильму просесть. Вайб: retro."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 6039,
+      "clips": [
+        {
+          "driveId": "1U7phIl0xfbYi2K9fBi722xcXGVH2S7kK"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:39:56.771943+00:00",
+        "tags": {
+          "moods": [
+            "light",
+            "atmospheric"
+          ],
+          "complexity": "balanced",
+          "watchWith": [
+            "group"
+          ],
+          "pacing": "dynamic",
+          "hiddenVibes": [
+            "superhero",
+            "sense of wonder",
+            "street-level grit"
+          ],
+          "themes": [
+            "crime"
+          ],
+          "emotions": [
+            "amusement",
+            "joy"
+          ],
+          "energy": "high",
+          "ending": "unknown",
+          "targetAudience": [
+            "worldbuilding lovers"
+          ],
+          "searchPhrases": [
+            "что-то легкое и приятное на вечер",
+            "атмосферный фильм, чтобы погрузиться",
+            "фильм под компанию без провисаний",
+            "фильм с чувством чуда и открытия",
+            "жесткое приземленное криминальное кино",
+            "динамичный фильм без скучных пауз",
+            "криминальная история с характером"
+          ],
+          "avoidPhrases": [
+            "если хочется тихое и созерцательное кино"
+          ],
+          "situations": [
+            "просмотр с друзьями",
+            "поздний вечер, когда хочется погрузиться",
+            "после тяжелого дня, чтобы разгрузиться",
+            "когда хочется держаться в напряжении",
+            "когда нужен эмоциональный заряд"
+          ],
+          "summary": "Легкое кино с понятным балансом эмоций и сюжета; может зайти в компании. Быстрый темп не дает фильму просесть. Вайб: superhero."
+        },
+        "embedding": null
+      }
+    },
+    {
+      "movieId": 15565073,
+      "clips": [
+        {
+          "driveId": "1C5cosYj0FySJjP8mj_ViM36QTn7AV48g"
+        }
+      ],
+      "ai": {
+        "version": 3,
+        "provider": "local-heuristic-v3",
+        "generatedAt": "2026-12-14T23:40:25.393543+00:00",
+        "tags": {
+          "moods": [
+            "atmospheric"
+          ],
+          "complexity": "thought-provoking",
+          "watchWith": [
+            "alone"
+          ],
+          "pacing": "balanced",
+          "hiddenVibes": [
+            "cinematic mood piece"
+          ],
+          "themes": [
+            "personal transformation"
+          ],
+          "emotions": [
+            "curiosity"
+          ],
+          "energy": "medium",
+          "ending": "unknown",
+          "targetAudience": [
+            "viewers seeking substance"
+          ],
+          "searchPhrases": [
+            "атмосферный фильм, чтобы погрузиться",
+            "фильм для спокойного просмотра одному",
+            "умный фильм, после которого хочется подумать",
+            "фильм с ровным темпом на вечер"
+          ],
+          "avoidPhrases": [
+            "если не хочется думать и вникать"
+          ],
+          "situations": [
+            "тихий вечер одному",
+            "поздний вечер, когда хочется погрузиться"
+          ],
+          "summary": "Атмосферное кино с идеями, которые остаются после просмотра; лучше всего сработает одному. Ровный темп держит внимание без перегруза. Вайб: cinematic mood piece."
+        },
+        "embedding": null
+      }
     }
   ]
 }
